@@ -1,0 +1,26 @@
+target: net.DirMamba_arch:DirMamba
+kwargs:
+  img_ch: 3
+  dim: 48
+  block_nums: [6, 6, 12]
+  patch_size: 8
+  ffn_scale: 3
+  num_heads: [2, 4, 8]
+  bias: false
+  scan_backend: auto
+  uncertainty:
+    aux_weight: 0.05
+    loss_weight: 0.01
+  preprocessor:
+    checkpoint: pretrained/VIVNet-AIO-5D.ckpt
+    checkpoint_key: state_dict
+    kwargs:
+      inp_channels: 3
+      out_channels: 3
+      dim: 48
+      num_blocks: [3, 3, 5]
+      num_refinement_blocks: 4
+      ffn_expansion_factor: 3
+      bias: false
+
+pad_multiple: 32

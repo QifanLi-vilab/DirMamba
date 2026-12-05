@@ -1,0 +1,36 @@
+name: CDD11-DirMamba-B
+model_type: DirMambaModel
+scale: 1
+
+network_g:
+  type: DirMamba
+  img_ch: 3
+  dim: 48
+  block_nums: [6, 6, 12]
+  patch_size: 8
+  ffn_scale: 3
+  num_heads: [2, 4, 8]
+  bias: false
+  scan_backend: auto
+  uncertainty:
+    aux_weight: 0.05
+    loss_weight: 0.01
+  preprocessor:
+    checkpoint: pretrained/VIVNet-CDD11-B.pth
+    checkpoint_key: params
+    kwargs:
+      inp_channels: 3
+      out_channels: 3
+      dim: 48
+      num_blocks: [3, 3, 5]
+      num_refinement_blocks: 4
+      ffn_expansion_factor: 3
+      bias: false
+
+# path
+path:
+  pretrain_network_g: pretrained/DirMamba-CDD.pth
+  strict_load_g: true
+  resume_state:
+
+
