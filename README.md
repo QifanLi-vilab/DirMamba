@@ -1,9 +1,12 @@
 # DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration
 
-Qifan Li, Binbin SONG<sup>*</sup>, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan<sup>†</sup>
+Qifan Li<sup>*</sup>, Binbin SONG<sup>*</sup>, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan<sup>†</sup>
+
+```xml
+<sup>*</sup>
+```
 
 <sup>*</sup> Co-first author · <sup>†</sup> Corresponding author
-
 
 ## Installation
 
@@ -41,11 +44,11 @@ python setup.py develop --no_cuda_ext
 
 Download the frozen prior weights from the [VIVNet repository](https://github.com/c-yn/VIVNet). Place the DirMamba and VIVNet checkpoints as shown below.
 
-| Evaluation | DirMamba checkpoint | VIVNet prior |
-| --- | --- | --- |
+| Evaluation        | DirMamba checkpoint                      | VIVNet prior                               |
+| ----------------- | ---------------------------------------- | ------------------------------------------ |
 | [AIO 3D](#aio-3d) | `All_in_One/pretrained/DirMamba-3D.ckpt` | `All_in_One/pretrained/VIVNet-AIO-3D.ckpt` |
 | [AIO 5D](#aio-5d) | `All_in_One/pretrained/DirMamba-5D.ckpt` | `All_in_One/pretrained/VIVNet-AIO-5D.ckpt` |
-| [CDD-11](#cdd-11) | `pretrained/DirMamba-CDD.pth` | `pretrained/VIVNet-CDD11-B.pth` |
+| [CDD-11](#cdd-11) | `pretrained/DirMamba-CDD.pth`            | `pretrained/VIVNet-CDD11-B.pth`            |
 
 ## AIO datasets
 
