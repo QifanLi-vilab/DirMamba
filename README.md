@@ -1,12 +1,8 @@
 # DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration
 
-Qifan Li<sup>*</sup>, Binbin SONG<sup>*</sup>, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan<sup>†</sup>
+Qifan Li<sup>&#42;</sup>, Binbin Song<sup>&#42;</sup>, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan<sup>†</sup>
 
-```xml
-<sup>*</sup>
-```
-
-<sup>*</sup> Co-first author · <sup>†</sup> Corresponding author
+<sup>&#42;</sup> Co-first author · <sup>†</sup> Corresponding author
 
 ## Installation
 
