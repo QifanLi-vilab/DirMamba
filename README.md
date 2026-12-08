@@ -172,4 +172,4 @@ Both scripts print PSNR and SSIM and append the scores to `metrics.jsonl` in the
 
 ## Acknowledgments
 
-The evaluation code uses [BasicSR](https://github.com/XPixelGroup/BasicSR) and [VIVNet](https://github.com/c-yn/VIVNet).
+We thank the authors of [BasicSR](https://github.com/XPixelGroup/BasicSR) and [VIVNet](https://github.com/c-yn/VIVNet) for sharing their work.
