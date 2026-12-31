@@ -53,7 +53,7 @@ def parse_args(argv=None):
     parser.add_argument("--cuda", type=int, default=0, help="Visible CUDA device index")
     parser.add_argument("--batch_size", type=int, default=6,
                         help="Maximum batch size for same-size images")
-    parser.add_argument("--seed", type=int, default=1)
+    parser.add_argument("--seed", type=int, default=6)
     parser.add_argument("--output_path", type=Path)
     parser.add_argument("--no_save", action="store_true", help="Skip saving noisy inputs and restored images")
     opt = parser.parse_args(argv)
